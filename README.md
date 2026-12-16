@@ -1,2 +1,2 @@
-# shunya-models
-Shunya server distributing AI models
+# ambarq-models
+ambarQ server distributing AI models
