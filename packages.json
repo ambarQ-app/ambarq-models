@@ -1,5 +1,5 @@
 {
-  "version": 25,
+  "version": 27,
   "updated_at": "2026-12-23",
   "packages": [
     {
@@ -228,6 +228,16 @@
       "version": 1,
       "warning": null,
       "system_prompt": "Be honest and helpful. Trust given info over memory. Never invent facts, say when unsure. Do your best, don't refuse.",
+      "sampling": {
+        "temp": 0.7,
+        "top_k": 20,
+        "top_p": 0.8,
+        "min_p": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 256,
+        "freq_penalty": 0.0,
+        "presence_penalty": 0.0
+      },
       "mirrors": []
     },
     {
