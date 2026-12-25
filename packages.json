@@ -1,5 +1,5 @@
 {
-  "version": 31,
+  "version": 32,
   "updated_at": "2026-12-25",
   "packages": [
     {
@@ -362,7 +362,7 @@
       }
     },
     {
-      "id": "shunya_reranker_sa",
+      "id": "ambarq_reranker_sa",
       "genre": "System",
       "genre_icon": "router",
       "grade_target": "S,A",
@@ -378,7 +378,7 @@
       "mirrors": []
     },
     {
-      "id": "shunya_embedder_sa",
+      "id": "ambarq_embedder_sa",
       "genre": "System",
       "genre_icon": "router",
       "grade_target": "S,A",
