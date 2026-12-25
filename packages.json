@@ -1,6 +1,6 @@
 {
-  "version": 27,
-  "updated_at": "2026-12-23",
+  "version": 30,
+  "updated_at": "2026-12-25",
   "packages": [
     {
       "id": "nomad2_s",
@@ -331,54 +331,23 @@
       "mirrors": []
     },
     {
-      "id": "nomad_core_sa",
+      "id": "nomad_core",
       "genre": "System",
       "genre_icon": "router",
-      "grade_target": "S,A",
+      "grade_target": "S,A,B",
       "display_name": "Nomad Core",
       "description": "Internal memory and routing model. Not user-facing.",
-      "model_file": "nomad_core_sa_q4_k_m.gguf",
-      "download_url": "https://huggingface.co/ambarQ-models/ambarq-models/resolve/main/nomad_core_sa_q4_k_m.gguf",
+      "model_file": "nomad_core_q4_k_m.gguf",
+      "download_url": "https://huggingface.co/ambarQ-models/ambarq-models/resolve/main/nomad_core_q4_k_m.gguf",
       "size_bytes": 434390592,
       "sha256": "0ea5890b0df6bc6e7dac9ae149302dff81b224c2b9b41fc33490d8c97671b8ca",
-      "version": 2,
+      "version": 1,
       "warning": null,
       "system_prompt": "Internal librarian model — not used for conversation.",
       "mirrors": [],
       "librarian": {
         "contract": 1,
         "base": "qwen3",
-        "n_ctx": 2048,
-        "jobs": [
-          "route",
-          "flag",
-          "facts",
-          "episode",
-          "note",
-          "condense",
-          "title",
-          "tidy"
-        ]
-      }
-    },
-    {
-      "id": "nomad_core_b",
-      "genre": "System",
-      "genre_icon": "router",
-      "grade_target": "B",
-      "display_name": "Nomad Core",
-      "description": "Internal memory and routing model. Not user-facing.",
-      "model_file": "nomad_core_b_q4_k_m.gguf",
-      "download_url": "https://huggingface.co/ambarQ-models/ambarq-models/resolve/main/nomad_core_b_q4_k_m.gguf",
-      "size_bytes": 397813184,
-      "sha256": "7b3a49ee4cf818bbf71322fd0e2b99df2c98b99f4c38a36fa5b4b36e065c8ad3",
-      "version": 2,
-      "warning": null,
-      "system_prompt": "Internal librarian model — not used for conversation.",
-      "mirrors": [],
-      "librarian": {
-        "contract": 1,
-        "base": "qwen25",
         "n_ctx": 2048,
         "jobs": [
           "route",
